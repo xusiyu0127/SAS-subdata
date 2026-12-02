@@ -1,0 +1,12 @@
+# RStudio session metadata and interactive R state
+.Rproj.user/
+.RData
+.Rhistory
+.Ruserdata
+
+# Outputs created by the README quick-start examples
+/reproduced_figures/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

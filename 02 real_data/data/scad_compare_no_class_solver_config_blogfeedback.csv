@@ -1,0 +1,2 @@
+"rho_init","rho_iter","eps_lqa","tol_zero","tol_lqa","tol_kkt","max_iter","linear_solve_tol","solver_mode","objective_diagnostic_relative_tol","initialization","within_lambda_selection","across_lambda_selection","repetitions","rho_is_fixed","mse_definition","r_source_md5","cpp_source_md5"
+1e-04,1e-08,1e-06,1e-06,1e-05,1e-04,3000,1e-08,"paper_fixed_ridge",1e-10,"independent warm-zero path and weighted ridge","lowest original SCAD objective after checks","weighted GCV",100,TRUE,"sum((beta_hat-beta_FULL)^2)","215b188e13c91d0a2f54a4fffb010aa2","d75c77a86f681c83d3e56b6fc8a77ae1"
