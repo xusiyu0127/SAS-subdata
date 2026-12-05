@@ -43,7 +43,7 @@ safe_log10 <- function(x) {
   log10(pmax(x, .Machine$double.eps))
 }
 
-method_order <- c("UNIF", "SAS_A", "SAS_L", "IBOSS")
+method_order <- c("UNIF", "IBOSS", "SAS_A", "SAS_L")
 method_labels <- c(
   UNIF = "'UNIF'",
   "SAS_A" = "SAS[A]",
@@ -54,7 +54,7 @@ method_colors <- c(
   UNIF = "#3C5488",
   "SAS_A" = "#E64B35",
   "SAS_L" = "#4DBBD5",
-  IBOSS = "#00A087"
+  IBOSS = "#D81AD9"
 )
 method_line_colors <- c(
   UNIF = "#303030",

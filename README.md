@@ -1,7 +1,5 @@
 # Optimal Subdata Selection for Massive High-Dimensional Data
 
-This repository contains the R and C++ implementation accompanying the manuscript by **Siyu Xu, Jiaqing Zhu, and Fasheng Sun**, prepared for submission to *Statistics and Computing*.
-
 ## Introduction
 
 - `01 simulation/final_master/linear/`: linear regression simulations. Run `code/linear_compare.R`; `code/plot_mse_boxplot_shared.R` provides plotting functions.
@@ -52,7 +50,7 @@ The supplied simulation results contain these repetition counts per setting and 
 
 ### Reproduce the figures from saved results
 
-The following R code generates the nine manuscript figures as PDF/PNG pairs under `reproduced_figures/`, without refitting models. Linear Figures 1–2 use q = 40; appendix Figures 6–9 use q = 20. Poisson Figures 3–4 use q = 5; Figure 5 is BlogFeedback. Simulation plots show log10 mean errors with interquartile intervals. The real-data boxplot shows log10 MSPE distributions; outliers are omitted from the display but retained in numerical summaries.
+The following R code generates the nine manuscript figures as PDF/PNG pairs under `reproduced_figures/`, without refitting models. Linear Figures 1–2 use q = 40; appendix Figures 6–9 use q = 20. Poisson Figures 3–4 use q = 5; Figure 5 is BlogFeedback.
 
 ```r
 root <- normalizePath(getwd(), winslash = "/", mustWork = TRUE)
