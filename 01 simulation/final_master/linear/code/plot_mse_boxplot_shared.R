@@ -274,6 +274,24 @@ make_case_plot <- function(
     sprintf("(%s) Case %d: %s", letters[case_number], case_number, distribution_label)
   }
 
+  title_margin <- margin(b = 4)
+  if (identical(distribution_label, "t5")) {
+    # Change only the display label; retain "t5" as the CSV identifier.
+    plain_caption <- case_caption
+    case_caption <- if (show_q) {
+      prefix <- sprintf("(%s) Case %d: q = %d (", letters[case_number], case_number, q_value)
+      bquote(.(prefix) * italic(t)[5] * ")")
+    } else {
+      prefix <- sprintf("(%s) Case %d: ", letters[case_number], case_number)
+      bquote(.(prefix) * italic(t)[5])
+    }
+    # Preserve the original title height so the panels do not move or shrink.
+    title_gp <- grid::gpar(fontfamily = "Arial", fontsize = 12)
+    title_margin[3] <- title_margin[3] +
+      grid::grobHeight(grid::textGrob(plain_caption, gp = title_gp)) -
+      grid::grobHeight(grid::textGrob(case_caption, gp = title_gp))
+  }
+
   ggplot(
     interval_df,
     aes(
@@ -382,7 +400,7 @@ make_case_plot <- function(
         hjust = 0.5,
         size = 12,
         color = "black",
-        margin = margin(b = 4)
+        margin = title_margin
       ),
       plot.title.position = "panel",
       legend.position = "right",
