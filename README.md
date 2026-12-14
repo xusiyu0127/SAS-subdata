@@ -112,4 +112,4 @@ Please cite the associated manuscript when using this code:
 
 > Xu, S., Zhu, J., and Sun, F. *Optimal Subdata Selection for Massive High-Dimensional Data*. Manuscript prepared for submission to Statistics and Computing.
 
-Contact: Siyu Xu (<xusiyu@nenu.edu.cn>) or corresponding author Fasheng Sun (<sunfs359@nenu.edu.cn>). A public repository URL and code license have not yet been assigned.
+Contact: Siyu Xu (<xusiyu@nenu.edu.cn>) or corresponding author Fasheng Sun (<sunfs359@nenu.edu.cn>). The code and simulation data are available at <https://github.com/xusiyu0127/SAS-subdata>. A code license has not yet been assigned.
